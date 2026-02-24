@@ -1,0 +1,80 @@
+export interface NavigationSubItem {
+    title: string;
+    description?: string;
+}
+
+export interface NavigationSection {
+    title: string;
+    items: NavigationSubItem[];
+}
+
+export interface NavigationItem {
+    label: string;
+    key: string;
+    megaMenu?: boolean;
+    sections?: NavigationSection[];
+}
+
+export const navigation: NavigationItem[] = [
+    {
+        label: "What we do",
+        key: "services",
+        megaMenu: true,
+        sections: [
+            {
+                title: "Strategy & Transformation",
+                items: [
+                    {
+                        title: "AI Consulting and Transformation",
+                        description:
+                            "Harness the power of artificial intelligence to transform business operations",
+                    },
+                    {
+                        title: "Enterprise System Modernization",
+                        description:
+                            "Transform legacy systems into modern, scalable architectures",
+                    },
+                    {
+                        title: "Digital Customer Experience",
+                        description:
+                            "Design exceptional user experiences that delight customers",
+                    },
+                ],
+            },
+            {
+                title: "Capabilities",
+                items: [
+                    { title: "Application Development" },
+                    { title: "Software Development" },
+                    { title: "UI/UX Design" },
+                    { title: "SaaS Development" },
+                    { title: "MVP Development" },
+                    { title: "Software Testing" },
+                ],
+            },
+            {
+                title: "Engineering",
+                items: [
+                    { title: "Web Development" },
+                    { title: "Mobile App Development" },
+                    { title: "Progressive Web App (PWA) Development" },
+                    { title: "Microservices Development" },
+                    { title: "API Development" },
+                    { title: "Software Product Development" },
+                    { title: "E-commerce Website Development" },
+                ],
+            },
+            {
+                title: "Marketing",
+                items: [
+                    { title: "SEO Services" },
+                    { title: "Digital Marketing" },
+                ],
+            },
+        ],
+    },
+    { label: "Engineering", key: "engineering" },
+    { label: "Industries", key: "industries" },
+    { label: "Resources", key: "resources" },
+    { label: "About", key: "about" },
+];
