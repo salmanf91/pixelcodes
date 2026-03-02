@@ -141,7 +141,7 @@ export default function Header() {
                                                 {section.items?.map((subItem, sIdx) => (
                                                     <div key={sIdx} className="space-y-1">
                                                         <Link
-                                                            href="#"
+                                                            href={subItem.href || "#"}
                                                             className="text-dark font-medium hover:text-primary flex items-center justify-between group"
                                                             onClick={() => setIsMobileMenuOpen(false)}
                                                         >

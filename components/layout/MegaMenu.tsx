@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { NavigationSection } from "./navigationData";
 
 interface MegaMenuProps {
@@ -18,7 +19,11 @@ export default function MegaMenu({ sections }: MegaMenuProps) {
 
                             <div className="flex flex-col gap-4">
                                 {section.items.map((item, i) => (
-                                    <div key={i} className="group cursor-pointer transition-all duration-300 transform hover:translate-x-1">
+                                    <Link
+                                        key={i}
+                                        href={item.href || '#'}
+                                        className="group cursor-pointer transition-all duration-300 transform hover:translate-x-1 block"
+                                    >
                                         <p className="font-semibold text-dark mb-1 transition-colors duration-300 group-hover:text-primary text-[15px] leading-tight">
                                             {item.title}
                                         </p>
@@ -27,7 +32,7 @@ export default function MegaMenu({ sections }: MegaMenuProps) {
                                                 {item.description}
                                             </p>
                                         )}
-                                    </div>
+                                    </Link>
                                 ))}
                             </div>
                         </div>

@@ -34,7 +34,7 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
 
                     {/* Column 1: Brand & Contact */}
-                    <div className="md:col-span-3 flex flex-col gap-6">
+                    <div className="md:col-span-3 flex flex-col items-center md:items-start text-center md:text-left gap-6">
                         <Link href="/" className="inline-block overflow-hidden">
                             <div className="w-10 h-10 overflow-hidden">
                                 <img
@@ -46,12 +46,12 @@ export default function Footer() {
                             </div>
                         </Link>
 
-                        <div className="flex flex-col gap-5">
+                        <div className="flex flex-col items-center md:items-start gap-5">
                             <p className="text-gray-500 text-[14px] leading-relaxed max-w-xs font-medium italic">
                                 We transform ideas into scalable, intelligent digital solutions.
                             </p>
 
-                            <div className="flex flex-col gap-1.5">
+                            <div className="flex flex-col items-center md:items-start gap-1.5">
                                 <span className="text-gray-400 font-bold uppercase text-[10px] tracking-widest">Office Address</span>
                                 <p className="text-dark font-medium leading-relaxed text-[15px]">
                                     City Arcade Building,<br />
@@ -59,9 +59,9 @@ export default function Footer() {
                                 </p>
                             </div>
 
-                            <div className="flex flex-col gap-1.5">
+                            <div className="flex flex-col items-center md:items-start gap-1.5 w-full">
                                 <span className="text-gray-400 font-bold uppercase text-[10px] tracking-widest">Connect</span>
-                                <div className="flex flex-col gap-1">
+                                <div className="flex flex-col items-center md:items-start gap-1">
                                     <a href="mailto:info@pixelcodes.in" className="text-dark font-medium hover:text-primary transition-colors text-[15px]">info@pixelcodes.in</a>
                                     <a href="tel:+918748077464" className="text-dark font-medium hover:text-primary transition-colors text-[15px]">+91 87480 77464</a>
                                 </div>
@@ -69,7 +69,7 @@ export default function Footer() {
                         </div>
 
                         {/* Social Links */}
-                        <div className="flex items-center gap-3 pt-2">
+                        <div className="flex items-center justify-center md:justify-start gap-3 pt-2">
                             <a
                                 href="https://www.instagram.com/pixelcodes.in/"
                                 target="_blank"
@@ -94,9 +94,9 @@ export default function Footer() {
                     </div>
 
                     {/* Column 2: Services Grid */}
-                    <div className="md:col-span-6 flex flex-col gap-8">
-                        <h4 className="text-gray-400 font-bold uppercase text-[10px] tracking-[0.2em]">Services</h4>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3">
+                    <div className="md:col-span-6 flex flex-col items-center md:items-start gap-8 py-8 md:py-0 border-y md:border-y-0 border-gray-50 md:border-none">
+                        <h4 className="text-gray-400 font-bold uppercase text-[10px] tracking-[0.2em] text-center md:text-left">Services</h4>
+                        <div className="grid grid-cols-2 gap-x-6 sm:gap-x-8 gap-y-3 w-full">
                             {footerLinks.services.map((link, idx) => (
                                 <Link
                                     key={idx}
@@ -111,9 +111,9 @@ export default function Footer() {
                     </div>
 
                     {/* Column 3: About & Navigation */}
-                    <div className="md:col-span-3 flex flex-col gap-8">
-                        <h4 className="text-gray-400 font-bold uppercase text-[10px] tracking-[0.2em]">Quick Links</h4>
-                        <div className="flex flex-col gap-4">
+                    <div className="md:col-span-3 flex flex-col items-center md:items-start gap-8 pt-4 md:pt-0">
+                        <h4 className="text-gray-400 font-bold uppercase text-[10px] tracking-[0.2em] text-center md:text-left">Quick Links</h4>
+                        <div className="flex flex-col items-center md:items-start gap-4">
                             {footerLinks.about.map((link, idx) => (
                                 <Link
                                     key={idx}
@@ -130,9 +130,9 @@ export default function Footer() {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="mt-10 pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400 font-medium">
+                <div className="mt-10 pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400 font-medium text-center md:text-left">
                     <p>© {new Date().getFullYear()} Pixelcodes. All rights reserved.</p>
-                    <div className="flex items-center gap-6 text-gray-500">
+                    <div className="flex items-center justify-center md:justify-start gap-6 text-gray-500">
                         <Link href="/terms" className="hover:text-primary transition-colors">Terms of Service</Link>
                         <Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
                     </div>

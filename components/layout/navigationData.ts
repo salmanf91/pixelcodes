@@ -1,6 +1,7 @@
 export interface NavigationSubItem {
     title: string;
     description?: string;
+    href?: string;
 }
 
 export interface NavigationSection {
@@ -44,7 +45,7 @@ export const navigation: NavigationItem[] = [
             {
                 title: "Capabilities",
                 items: [
-                    { title: "Application Development" },
+                    { title: "Application Development", href: "/services/application-development" },
                     { title: "Software Development" },
                     { title: "UI/UX Design" },
                     { title: "SaaS Development" },
