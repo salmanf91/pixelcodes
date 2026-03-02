@@ -8,9 +8,9 @@ const categories = [
         label: 'AI',
         items: [
             { name: 'GPT', slug: 'openai' },
-            { name: 'Prompt Engineering', slug: 'openai' },
+            { name: 'Prompt Engineering', slug: 'anthropic' },
             { name: 'Llama Index', slug: 'stackshare' },
-            { name: 'Git Copilot', slug: 'githubcopilot' }
+            { name: 'Git Copilot', slug: 'github-copilot' }
         ]
     },
     {
@@ -19,10 +19,10 @@ const categories = [
         items: [
             { name: 'React Native', slug: 'react' },
             { name: 'React', slug: 'react' },
-            { name: 'Next.js', slug: 'nextdotjs' },
+            { name: 'Next.js', slug: 'next-dot-js' },
             { name: 'Flutter', slug: 'flutter' },
             { name: 'Angular', slug: 'angular' },
-            { name: 'Vue.js', slug: 'vuedotjs' },
+            { name: 'Vue.js', slug: 'vue-dot-js' },
             { name: 'Native iOS', slug: 'apple' },
             { name: 'Android', slug: 'android' }
         ]
@@ -32,10 +32,10 @@ const categories = [
         label: 'Backend',
         items: [
             { name: 'Python', slug: 'python' },
-            { name: 'Node.js', slug: 'nodedotjs' },
+            { name: 'Node.js', slug: 'node-dot-js' },
             { name: 'NestJS', slug: 'nestjs' },
             { name: 'PHP', slug: 'php' },
-            { name: 'Spring Boot', slug: 'springboot' },
+            { name: 'Spring Boot', slug: 'spring-boot' },
             { name: 'Django', slug: 'django' },
             { name: 'Firebase', slug: 'firebase' },
             { name: 'Laravel', slug: 'laravel' }
@@ -59,7 +59,7 @@ const categories = [
         label: 'QA',
         items: [
             { name: 'Selenium', slug: 'selenium' },
-            { name: 'Manual Testing', slug: 'checkmarx' }
+            { name: 'Manual Testing', slug: 'simpleicons' }
         ]
     },
     {
@@ -73,8 +73,8 @@ const categories = [
         id: 'deployment',
         label: 'Deployment',
         items: [
-            { name: 'Digital Ocean', slug: 'digitalocean' },
-            { name: 'AWS', slug: 'aws' }
+            { name: 'Digital Ocean', slug: 'digital-ocean' },
+            { name: 'AWS', slug: 'amazon-aws' }
         ]
     }
 ];
@@ -144,11 +144,14 @@ export default function Technologies() {
                             >
                                 <div className="w-12 h-12 md:w-14 md:h-14 bg-gray-50/80 rounded-2xl flex items-center justify-center p-3 md:p-3.5 transition-all duration-300 group-hover:bg-primary/10 group-hover:rotate-3">
                                     <img
-                                        src={`https://cdn.simpleicons.org/${item.slug}/112B72`}
+                                        src={`https://api.iconify.design/simple-icons:${item.slug}.svg?color=%23112b72`}
                                         alt={item.name}
                                         className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-110"
                                         onError={(e) => {
-                                            (e.target as HTMLImageElement).src = `https://cdn.simpleicons.org/simpleicons/112B72`;
+                                            const target = e.target as HTMLImageElement;
+                                            if (!target.src.includes('lucide')) {
+                                                target.src = `https://api.iconify.design/lucide:cpu.svg?color=%23112b72`;
+                                            }
                                         }}
                                     />
                                 </div>
