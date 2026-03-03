@@ -5,15 +5,15 @@ import Link from 'next/link';
 
 const footerLinks = {
     services: [
-        { label: "Core Development", href: "#" },
+        { label: "SaaS Development", href: "/services/saas-development" },
         { label: "Web Development", href: "#" },
         { label: "Mobile App Development", href: "#" },
-        { label: "E-commerce Solutions", href: "#" },
+        { label: "MVP Development", href: "/services/mvp-development" },
         { label: "Custom Dashboards", href: "#" },
         { label: "API Management", href: "#" },
-        { label: "UI/UX Design", href: "#" },
+        { label: "UI/UX Design", href: "/services/ui-ux-design" },
         { label: "SEO & Performance", href: "#" },
-        { label: "Digital Transformation", href: "#" },
+        { label: "Software Testing", href: "/services/software-testing" },
         { label: "Automation Services", href: "#" },
         { label: "Cloud Hosting", href: "#" },
         { label: "Maintenance & Support", href: "#" },

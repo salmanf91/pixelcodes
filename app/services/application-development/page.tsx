@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import CTA from '@/components/CTA/CTA';
 import { Layers, Building2, RefreshCw, Unplug, Activity, Shield, CircleCheck, BrainCircuit } from '@/components/Icons';
 
@@ -62,7 +63,7 @@ export default function ApplicationDevelopment() {
                         <span className="text-dark tracking-[0.2em]">Application Development</span>
                     </div>
 
-                    <div className="max-w-4xl mx-auto">
+                    <div className="max-w-4xl mx-auto text-center">
                         <h1 className="text-3xl md:text-5xl lg:text-[48px] font-medium text-dark tracking-[-0.04em] leading-[1.1] mb-8">
                             Scalable. Seamless. <br />
                             <span className="text-gray-400">Superior Applications.</span>
@@ -90,36 +91,45 @@ export default function ApplicationDevelopment() {
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-[100px] -ml-48 -mb-48"></div>
 
                 <div className="max-w-[1200px] 2xl:max-w-[1320px] mx-auto px-5 w-full relative z-10">
-                    <div className="flex flex-col lg:flex-row gap-16 lg:gap-24">
-                        <div className="lg:w-1/3 flex flex-col">
-                            <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium text-dark tracking-tight leading-tight mb-0">
-                                Engineering <br />
-                                <span className="text-gray-400">Business Impact.</span>
-                            </h2>
+                    {/* Centered Heading & Description */}
+                    <div className="text-center max-w-4xl mx-auto mb-10">
+                        <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium text-dark tracking-tight leading-tight mb-8">
+                            Engineering <span className="text-gray-400">Business Impact.</span>
+                        </h2>
+                        <p className="text-xl md:text-2xl text-dark leading-relaxed font-light max-w-4xl mx-auto">
+                            At <span className="font-bold text-primary">Pixelcode</span>, we deliver end-to-end application development services that help businesses innovate faster, scale efficiently, and accelerate digital transformation.
+                        </p>
+                    </div>
 
-                            {/* Centered Grayscale Service Icon */}
-                            <div className="flex-grow flex items-center justify-center py-12 lg:py-0">
-                                <BrainCircuit size={180} className="text-gray-200" strokeWidth={1} />
+                    <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+                        {/* LHS: The Image */}
+                        <div className="lg:w-1/4 flex justify-center">
+                            <div className="relative group">
+                                <div className="absolute inset-0 bg-primary/10 rounded-full blur-2xl group-hover:bg-primary/20 transition-all duration-700"></div>
+                                <Image
+                                    src="/images/business-growth.png"
+                                    alt="Business Growth"
+                                    width={300}
+                                    height={300}
+                                    className="relative z-10 opacity-20 grayscale brightness-110 group-hover:opacity-40 transition-all duration-700 group-hover:scale-105"
+                                />
                             </div>
                         </div>
-                        <div className="lg:w-2/3">
-                            <div className="space-y-12">
-                                <p className="text-xl md:text-2xl text-dark leading-relaxed font-light">
-                                    At <span className="font-bold text-primary">Pixelcode</span>, we deliver end-to-end application development services that help businesses innovate faster, scale efficiently, and accelerate digital transformation.
-                                </p>
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-                                    <div className="p-8 bg-white/70 backdrop-blur-md border border-white/50 rounded-3xl shadow-sm hover:shadow-md transition-all">
-                                        <h4 className="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-4">The Methodology_</h4>
-                                        <p className="text-gray-500 text-sm md:text-base leading-relaxed font-light">
-                                            From product strategy and UI/UX design to cloud-native application development and enterprise-grade platforms, we use modern architectures, secure APIs, and scalable frameworks to build high-performance solutions.
-                                        </p>
-                                    </div>
-                                    <div className="p-8 bg-white/70 backdrop-blur-md border border-white/50 rounded-3xl shadow-sm hover:shadow-md transition-all">
-                                        <h4 className="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-4">The Execution_</h4>
-                                        <p className="text-gray-500 text-sm md:text-base leading-relaxed font-light">
-                                            Our agile, engineering-driven approach ensures reliability, seamless integrations, robust security, and exceptional user experiences—empowering organizations to launch faster and achieve measurable impact.
-                                        </p>
-                                    </div>
+
+                        {/* RHS: The Execution Boxes */}
+                        <div className="lg:w-3/4">
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <div className="p-8 bg-white/70 backdrop-blur-md border border-white/50 rounded-3xl shadow-sm hover:shadow-md transition-all">
+                                    <h4 className="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-4">The Methodology_</h4>
+                                    <p className="text-gray-500 text-sm md:text-base leading-relaxed font-light">
+                                        From product strategy and UI/UX design to cloud-native application development and enterprise-grade platforms, we use modern architectures, secure APIs, and scalable frameworks to build high-performance solutions.
+                                    </p>
+                                </div>
+                                <div className="p-8 bg-white/70 backdrop-blur-md border border-white/50 rounded-3xl shadow-sm hover:shadow-md transition-all">
+                                    <h4 className="text-[10px] font-bold text-primary uppercase tracking-[0.2em] mb-4">The Execution_</h4>
+                                    <p className="text-gray-500 text-sm md:text-base leading-relaxed font-light">
+                                        Our agile, engineering-driven approach ensures reliability, seamless integrations, robust security, and exceptional user experiences—empowering organizations to launch faster and achieve measurable impact.
+                                    </p>
                                 </div>
                             </div>
                         </div>
@@ -189,11 +199,10 @@ export default function ApplicationDevelopment() {
                         {/* LHS: The Technical Blueprint */}
                         <div className="lg:col-span-6">
                             <div className="mb-12">
-                                <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium text-dark tracking-tight leading-tight mb-8">
+                                <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium text-dark tracking-tight leading-tight">
                                     Built for scale, <br />
                                     <span className="text-gray-400">engineered for stability.</span>
                                 </h2>
-                                <div className="w-20 h-1 bg-primary/20"></div>
                             </div>
 
                             <div className="grid grid-cols-1 gap-12 mt-12">
