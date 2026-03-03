@@ -311,3 +311,227 @@ export const RefreshCw = ({ size = 24, ...props }: IconProps) => (
         <path d="M3 21v-5h5" />
     </svg>
 );
+
+export const Settings = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+        <circle cx="12" cy="12" r="3" />
+    </svg>
+);
+
+export const DigitalEngineering = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 100 100"
+        fill="currentColor"
+        {...props}
+    >
+        {/* Top-Left Disintegrating Pixel Fragments */}
+        <rect x="12" y="28" width="6" height="6" />
+        <rect x="22" y="38" width="9" height="9" />
+        <rect x="34" y="26" width="11" height="11" />
+        <rect x="34" y="52" width="13" height="13" />
+        <rect x="54" y="22" width="14" height="14" />
+        <rect x="54" y="44" width="12" height="12" />
+        <rect x="71" y="36" width="9" height="9" />
+
+        {/* The Gear - Hand-coded to match the partial curve and teeth of the image */}
+        <path d="M85.4,36.5 L91.8,32.7 L95.2,38.5 L88.8,42.3 C89.9,45.4 90.5,48.6 90.5,52 C90.5,53.2 90.4,54.4 90.2,55.5 L97.8,57.1 L96.2,64.4 L88.6,62.8 C87.3,67.6 85.1,72.1 82.1,76 L87.8,81.4 L82.5,86.7 L76.8,81.3 C72.8,84.4 68.3,86.6 63.5,88 L65.1,95.6 L57.8,97.2 L56.2,89.6 C54.8,89.9 53.4,90 52,90 C49,90 46.2,89.5 43.5,88.7 L39.7,95.1 L33.9,91.7 L37.7,85.3 C34.5,83.9 31.4,82 28.7,79.7 L22.4,85.1 L17.5,79.4 L23.8,74.1 C21.4,70.9 19.4,67.4 18.1,63.6 L10.6,65.2 L9.1,57.9 L16.5,56.3 C16.2,54.9 16,53.5 16,52 C16,42.5 20.3,34 27.1,28.3 L25.1,21.5 L32.3,19.4 L34.3,26.2 C38.6,23.7 43.4,22.2 48.6,21.6 L47,14 L54.3,12.5 L55.9,20.1 C57.3,19.8 58.7,19.7 60,19.7 C76.8,19.7 90.5,33.4 90.5,52" fill="none" stroke="currentColor" strokeWidth="8" strokeLinecap="round" />
+
+        {/* Inner Hub Circle */}
+        <path d="M52,70 C61.9,70 70,61.9 70,52 C70,42.1 61.9,34 52,34" fill="none" stroke="currentColor" strokeWidth="8" strokeLinecap="round" />
+    </svg>
+);
+export const Cloud = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <path d="M17.5 19a3.5 3.5 0 1 1 0-7c.2 0 .4 0 .6.1a7 7 0 1 1 13.3-2.1c.1 0 .1 0 .1.1A4.5 4.5 0 0 1 17.5 19Z" />
+    </svg>
+);
+
+export const Cpu = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <rect width="16" height="16" x="4" y="4" rx="2" />
+        <rect width="6" height="6" x="9" y="9" rx="1" />
+        <path d="M15 2v2" />
+        <path d="M15 20v2" />
+        <path d="M2 15h2" />
+        <path d="M2 9h2" />
+        <path d="M20 15h2" />
+        <path d="M20 9h2" />
+        <path d="M9 2v2" />
+        <path d="M9 20v2" />
+    </svg>
+);
+
+export const Database = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <ellipse cx="12" cy="5" rx="9" ry="3" />
+        <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+        <path d="M3 12A9 3 0 0 0 21 12" />
+    </svg>
+);
+
+export const Zap = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <path d="M4 14.71 13.91 3l-1.91 8.29H20L10.09 21l1.91-8.29H4z" />
+    </svg>
+);
+
+export const BarChart = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <line x1="12" x2="12" y1="20" y2="10" />
+        <line x1="18" x2="18" y1="20" y2="4" />
+        <line x1="6" x2="6" y1="20" y2="16" />
+    </svg>
+);
+export const Compass = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <circle cx="12" cy="12" r="10" />
+        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+    </svg>
+);
+export const Bug = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <rect width="8" height="14" x="8" y="6" rx="4" />
+        <path d="m19 7-3 2" />
+        <path d="m5 7 3 2" />
+        <path d="m19 19-3-2" />
+        <path d="m5 19 3-2" />
+        <path d="M20 13h-4" />
+        <path d="M4 13h4" />
+        <path d="m10 4 1 2" />
+        <path d="m14 4-1 2" />
+    </svg>
+);
+
+export const Gauge = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <path d="m12 14 4-4" />
+        <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+    </svg>
+);
+
+export const MousePointer = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z" />
+        <path d="m13 13 6 6" />
+    </svg>
+);
+
+export const Search = ({ size = 24, ...props }: IconProps) => (
+    <svg
+        width={size}
+        height={size}
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        {...props}
+    >
+        <circle cx="11" cy="11" r="8" />
+        <path d="m21 21-4.3-4.3" />
+    </svg>
+);

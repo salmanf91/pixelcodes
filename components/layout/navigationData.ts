@@ -46,11 +46,11 @@ export const navigation: NavigationItem[] = [
                 title: "Capabilities",
                 items: [
                     { title: "Application Development", href: "/services/application-development" },
-                    { title: "Software Development" },
-                    { title: "UI/UX Design" },
-                    { title: "SaaS Development" },
-                    { title: "MVP Development" },
-                    { title: "Software Testing" },
+                    { title: "Software Development", href: "/services/software-development" },
+                    { title: "UI/UX Design", href: "/services/ui-ux-design" },
+                    { title: "SaaS Development", href: "/services/saas-development" },
+                    { title: "MVP Development", href: "/services/mvp-development" },
+                    { title: "Software Testing", href: "/services/software-testing" },
                 ],
             },
             {
